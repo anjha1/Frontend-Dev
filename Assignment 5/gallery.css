@@ -1,0 +1,82 @@
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #2c3e50;
+    margin-bottom: 40px;
+}
+
+/* -------------------- Gallery Container (CSS Grid) -------------------- */
+.gallery-grid {
+    display: grid; /* Requirement: Use grid */
+    /* Requirement: Responsive layout (adjusts column count) */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+/* -------------------- Gallery Item Styling -------------------- */
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    margin: 0; /* Reset default figure margin */
+    cursor: pointer;
+    
+    /* Requirement: CSS box-shadow and border-radius */
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease;
+    border-radius: 10px; /* Match container radius */
+}
+
+/* -------------------- Hover Effect -------------------- */
+
+/* Requirement: When hovered, image should slightly scale up */
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+/* Requirement: When hovered, the whole item gets a better shadow */
+.gallery-item:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* -------------------- Caption Overlay Styling -------------------- */
+
+.caption-overlay {
+    /* Requirement: Show a caption overlay using position: absolute */
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 1.1em;
+    font-weight: bold;
+    
+    /* Requirement: Show caption overlay using opacity (starts hidden) */
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* Requirement: Show caption overlay on hover */
+.gallery-item:hover .caption-overlay {
+    opacity: 1;
+}

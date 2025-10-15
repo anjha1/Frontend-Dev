@@ -1,0 +1,134 @@
+:root {
+    font-size: 16px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding-top: 60px; /* Space for the fixed header (60px height) */
+    background-color: #1e1e1e; /* Custom dark background */
+    color: #f4f4f4; /* High-contrast light text */
+    min-height: 100vh; /* Use vh */
+    display: flex;
+    flex-direction: column;
+}
+
+/* -------------------- Header Styling -------------------- */
+.main-header {
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px; /* Use px */
+    background-color: #007acc; /* Custom background color */
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px; /* Use px */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+.main-header h1 {
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+.main-header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+.main-header nav ul li {
+    margin-left: 1.5em; 
+}
+
+.main-header nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1em; 
+    padding: 0.5em 0.8em;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.main-header nav ul li a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* -------------------- Main Content Styling -------------------- */
+main {
+    flex-grow: 1;
+    padding: 20px; 
+    width: 90%; 
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 40px 0;
+}
+
+.bio-content {
+    flex: 2;
+    font-size: 1.1rem; 
+    line-height: 1.6;
+}
+
+.profile-image-container {
+    flex: 1;
+    text-align: center;
+}
+
+.profile-image-container img {
+    width: 100%;
+    max-width: 200px; 
+    height: auto;
+    border-radius: 50%;
+    border: 5px solid #007acc; 
+    display: block;
+    margin: 0 auto;
+}
+
+/* -------------------- Footer Styling -------------------- */
+.main-footer {
+    /* Requirement: Footer stays at the bottom (using flexbox on body) */
+    background-color: #005691; /* Custom background color */
+    color: #ffffff;
+    text-align: center;
+    padding: 1rem 0; 
+    font-size: 0.9em; 
+    margin-top: auto; 
+}
+
+/* Media Query for smaller screens (optional but good practice) */
+@media (max-width: 600px) {
+    .main-header {
+        flex-direction: column;
+        height: auto;
+        padding-top: 10px;
+    }
+
+    .main-header nav ul {
+        padding-bottom: 10px;
+    }
+
+    body {
+        padding-top: 100px; 
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .main-header h1 {
+        margin-bottom: 10px;
+    }
+}

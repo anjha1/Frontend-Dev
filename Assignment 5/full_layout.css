@@ -1,0 +1,240 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    background-color: #f4f7f9;
+    color: #333;
+    padding-top: 70px; /* Space for the fixed/sticky header */
+}
+
+/* -------------------- Box Model Demonstration -------------------- */
+h1, h2, h3, p {
+    
+    margin: 0;
+    padding: 0;
+}
+
+section {
+    padding: 80px 5%; 
+    border-bottom: 1px solid #eee;
+}
+
+/* -------------------- Header (Sticky Positioning) -------------------- */
+.main-header {
+    background-color: rgba(44, 62, 80, 0.95); /* Using rgba() color */
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    /* Requirement: Sticky at top (Sticky Positioning) */
+    position: sticky; 
+    top: 0;
+    z-index: 100;
+    
+    /* Use outline property */
+    outline: 2px solid #3498db; 
+}
+
+.main-header .logo {
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+.main-header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+.main-header nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border: 1px solid transparent; /* Border property */
+    transition: background-color 0.3s;
+}
+
+.main-header nav ul li a:hover {
+    background-color: rgba(52, 152, 219, 0.2);
+    border-color: #3498db;
+}
+
+/* -------------------- Hero Section -------------------- */
+.hero-section {
+    height: 60vh; /* Use vh */
+    background-image: url('https://picsum.photos/1600/1000?random=12');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative; /* Relative positioning for child absolute element */
+    
+    /* Apply a gradient overlay */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://picsum.photos/1600/1000?random=12');
+}
+
+.hero-content {
+    text-align: center;
+    color: white;
+    max-width: 700px;
+    /* Margin property */
+    margin: 20px;
+}
+
+.hero-content h1 {
+    font-size: 3.5em;
+    margin-bottom: 15px;
+    /* Outline property for effect */
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+}
+
+/* Requirement: Fixed Positioning */
+.fixed-badge {
+    position: fixed; 
+    top: 100px; /* Below the header */
+    right: 20px;
+    background-color: #e74c3c;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    z-index: 50;
+    font-weight: bold;
+}
+
+/* -------------------- About Section -------------------- */
+.about-section {
+    display: flex; /* Flexbox for responsive alignment */
+    align-items: center;
+    gap: 50px;
+    background-color: white;
+    position: relative; /* Relative positioning for internal absolute element */
+}
+
+.about-content, .about-image-container {
+    flex: 1; /* Two equal columns */
+}
+
+.about-section h2 {
+    color: #2c3e50;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.about-image-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    /* Border and Shadow Box Model properties */
+    border: 5px solid #bdc3c7;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Requirement: Absolute Positioning */
+.positioned-detail {
+    position: absolute; /* Absolute positioning */
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #3498db;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    /* Outline property */
+    outline: 2px dashed white;
+}
+
+/* -------------------- Services Section -------------------- */
+.services-section {
+    text-align: center;
+    background-color: #ecf0f1;
+}
+
+.services-grid {
+    display: flex; /* Flexbox for three boxes in a row */
+    gap: 30px;
+    margin-top: 40px;
+    justify-content: center;
+}
+
+.service-box {
+    flex: 1;
+    max-width: 300px;
+    background-color: white;
+    /* Box Model: margin, padding, border */
+    padding: 25px; 
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* -------------------- Contact Section -------------------- */
+.contact-section {
+    text-align: center;
+    background-color: white;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 400px;
+    margin: 30px auto 0;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border: 1px solid #bdc3c7;
+    border-radius: 5px;
+    box-sizing: border-box;
+    /* outline property */
+    outline: none;
+}
+
+.contact-form button {
+    background-color: #2ecc71;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* -------------------- Footer -------------------- */
+.main-footer {
+    background-color: #34495e;
+    color: #ecf0f1;
+    text-align: center;
+    /* Padding property */
+    padding: 20px 0;
+    font-size: 0.9em;
+}
+
+/* Requirement: Relative Positioning */
+.relative-text {
+    position: relative; /* Relative positioning */
+    top: 2px;
+    color: #f1c40f;
+}
+
+/* -------------------- Responsive Alignment -------------------- */
+@media (max-width: 800px) {
+    .about-section {
+        flex-direction: column; /* Stack columns on smaller screens */
+    }
+
+    .services-grid {
+        flex-direction: column; /* Stack service boxes on smaller screens */
+        align-items: center;
+    }
+
+    .service-box {
+        width: 80%;
+    }
+}

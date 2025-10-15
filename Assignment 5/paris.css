@@ -1,0 +1,152 @@
+/* General Reset and Base Styles */
+body {
+    font-family: 'Georgia', serif;
+    margin: 0;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Header and Navigation */
+header {
+    background-color: #3f51b5;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 3em; /* Different font size */
+    font-weight: 900; /* Different font weight */
+    margin: 0;
+}
+
+nav {
+    background-color: #303f9f;
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #263238;
+}
+
+/* -------------------- Main Section Styling -------------------- */
+main {
+    padding-top: 0;
+}
+
+.section-full-width {
+    padding: 60px 5%; /* Use padding for spacing */
+    min-height: 400px;
+    box-sizing: border-box; /* Include padding/border in element's total width/height */
+}
+
+/* Use different font sizes and weights for headings */
+.section-heading {
+    font-size: 2.5em; /* Different font size */
+    font-weight: 700; /* Different font weight */
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #ccc; /* Use border to define sections */
+}
+
+.section-full-width p {
+    margin-bottom: 20px; /* Use margins for paragraph spacing */
+    max-width: 900px;
+}
+
+/* Background Color/Image Sections */
+.intro-section {
+    background-color: #e8eaf6; /* Full-width background color */
+    color: #1a237e;
+    border: 5px solid #c5cae9; /* Use border to define clear sections */
+}
+
+/* Section with Linear Gradient and Parallax */
+.landmarks-section {
+    background-image: linear-gradient(to right, #f44336, #ff9800); /* Apply linear gradient */
+    color: white;
+    background-attachment: fixed; /* Parallax-like effect */
+    background-size: cover;
+    background-position: center;
+    border: 1px solid #d32f2f;
+}
+
+.landmarks-section .section-heading,
+.landmarks-section p {
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Section with Radial Gradient */
+.cuisine-section {
+    /* Apply radial gradient */
+    background-image: radial-gradient(circle at top left, #fffde7, #ffee58);
+    color: #333;
+    padding: 80px 5%;
+    margin: 30px 0; /* Use margins to separate sections */
+    border: 8px dashed #ffd740;
+}
+
+/* Section with Parallax Effect */
+.culture-section {
+    background-image: url('https://picsum.photos/1200/800?random=1'); /* Placeholder image */
+    background-attachment: fixed; /* Parallax-like effect (second instance) */
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 5%;
+    /* Subtle overlay for better text contrast */
+    position: relative;
+    overflow: hidden;
+}
+
+.culture-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+}
+
+.culture-section > * {
+    position: relative;
+    z-index: 2;
+}
+
+.culture-section .section-heading,
+.culture-section p {
+    text-shadow: 1px 1px 3px black;
+}
+
+/* Footer */
+footer {
+    background-color: #263238;
+    color: #cfd8dc;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9em;
+    border-top: 5px double #546e7a;
+}

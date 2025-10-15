@@ -1,0 +1,107 @@
+/* General Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #f4f7f6;
+    color: #333;
+    text-align: center;
+}
+
+header {
+    background-color: #00796b;
+    color: white;
+    padding: 30px 20px;
+    margin-bottom: 30px;
+}
+
+h1 {
+    margin: 0;
+}
+
+/* -------------------- Team Container (Flexbox or Grid) -------------------- */
+.team-container {
+    display: flex; /* Requirement: Use display: flex */
+    justify-content: center;
+    gap: 30px; /* Spacing between cards */
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto 50px auto;
+}
+
+/* -------------------- Team Card Styling (Box Model) -------------------- */
+.team-card {
+    flex: 1; /* Allows columns to grow and shrink equally */
+    max-width: 350px;
+    
+    /* Box Model for uniform spacing */
+    padding: 25px; /* Uniform padding */
+    margin: 10px; /* Uniform margin (for internal layout adjustment) */
+    
+    background-color: white;
+    border: 1px solid #e0e0e0; /* Add borders */
+    border-radius: 12px; /* Rounded corners */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Shadow effects */
+    
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: left;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.member-name {
+    color: #00796b;
+    margin-top: 0;
+    font-size: 1.5em;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #b2dfdb;
+}
+
+.member-role {
+    color: #388e3c;
+    font-weight: 600;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.member-description {
+    font-size: 0.95em;
+    line-height: 1.6;
+}
+
+/* -------------------- Highlighted Card Styling -------------------- */
+.highlight {
+    background-color: #e0f2f1; /* Different background color */
+    border: 3px solid #ff5722; /* Different border style/color */
+    box-shadow: 0 6px 15px rgba(255, 87, 34, 0.4);
+    position: relative;
+    /* Optional: Add a 'badge' */
+}
+
+.highlight .member-name {
+    color: #ff5722;
+    border-bottom-color: #ffccbc;
+}
+
+/* -------------------- Responsive Layout (Single Column) -------------------- */
+/* Requirement: Adjust to a single column when screen is smaller than 600px */
+@media (max-width: 600px) {
+    .team-container {
+        flex-direction: column; /* Stack cards vertically */
+        align-items: center; /* Center the cards */
+        gap: 20px;
+    }
+
+    .team-card {
+        max-width: 90%; /* Take up most of the screen width */
+        margin: 10px auto; /* Center with auto margins */
+    }
+}
+
+footer {
+    background-color: #263238;
+    color: white;
+    padding: 15px;
+}

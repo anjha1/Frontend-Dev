@@ -1,0 +1,90 @@
+/* General Styling */
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #fcfcfc;
+    color: #1e1e1e;
+    margin: 0;
+    padding: 20px;
+}
+
+article {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+/* -------------------- Header and Meta Styling -------------------- */
+header h1 {
+    font-size: 2.5em;
+    color: #333;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 5px;
+}
+
+.article-meta {
+    font-style: italic;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* -------------------- Paragraph Styling -------------------- */
+
+/* Requirement: Consistent spacing between paragraphs */
+.article-body p {
+    line-height: 1.7;
+    text-align: justify;
+    margin-bottom: 1.5em; /* Add consistent margin between paragraphs */
+}
+
+/* Requirement: Style the first letter of each paragraph */
+.article-body p::first-letter {
+    font-size: 3em; /* Larger font */
+    color: #a04000;
+    float: left;
+    margin-right: 8px;
+    line-height: 1;
+    font-weight: bold;
+}
+
+/* Requirement: Make the first line of each paragraph bold */
+.article-body p::first-line {
+    font-weight: bold;
+    color: #333;
+}
+
+/* -------------------- Mark Tag Styling -------------------- */
+
+/* Requirement: Highlight key words using <mark> and style it with custom background color */
+mark {
+    background-color: #ffeb3b; /* Custom background color (yellow) */
+    color: #333;
+    padding: 2px 5px;
+    border-radius: 3px;
+    font-weight: 600;
+}
+
+/* -------------------- Blockquote Styling -------------------- */
+
+/* Requirement: Add a left border and background color to emphasize the blockquote section */
+blockquote {
+    border-left: 5px solid #009688; /* Add left border */
+    background-color: #e0f2f1; /* Add background color */
+    padding: 15px 20px;
+    margin: 30px 0; /* Consistent spacing */
+    font-style: italic;
+    color: #004d40;
+    position: relative;
+    line-height: 1.5;
+}
+
+.key-quote::before {
+    content: '“';
+    font-size: 4em;
+    color: rgba(0, 150, 136, 0.2);
+    position: absolute;
+    top: 5px;
+    left: 10px;
+}
