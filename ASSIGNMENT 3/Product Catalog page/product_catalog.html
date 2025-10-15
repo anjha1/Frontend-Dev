@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Catalog</title>
+  <style>
+    
+    table {
+      width: 80%; 
+      border-collapse: collapse; 
+      margin: 20px auto; 
+      font-family: Arial, sans-serif;
+    }
+
+    th, td {
+      border: 1px solid #ddd; 
+      padding: 10px;
+      text-align: left; 
+    }
+
+    thead th {
+      background-color: #f2f2f2; 
+      color: #333;
+    }
+
+    caption {
+      margin-bottom: 10px;
+      font-weight: bold;
+      font-size: 1.1em;
+    }
+
+    
+    td img {
+      display: block; 
+      margin-bottom: 5px;
+    }
+
+   
+    .in-stock {
+      color: green;
+      font-weight: bold;
+    }
+    .out-of-stock {
+      color: red;
+      font-weight: bold;
+    }
+    .limited {
+      color: orange;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>Product Catalog</h1>
+  <table>
+    <caption>Available Products</caption>
+    <thead>
+      <tr>
+        <th>Product Name</th>
+        <th>Description</th>
+        <th>Price</th>
+        <th>Availability</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Wireless Mouse</td>
+        <td><img src="https://www.tpstech.in/cdn/shop/products/HP_220_Silent_Wireless_Mouse_from_tpstech.in-main3.jpg?v=1657774713&width=713" alt="Wireless Mouse" width="100"><br>Ergonomic wireless mouse</td>
+        <td>₹499</td>
+        <td class="in-stock">In Stock</td>
+      </tr>
+      <tr>
+        <td>USB Keyboard</td>
+        <td><img src="https://m.media-amazon.com/images/I/71E0VC4P5KL._SX679_.jpg" alt="USB Keyboard" width="100"><br>Compact keyboard</td>
+        <td>₹699</td>
+        <td class="out-of-stock">Out of Stock</td>
+      </tr>
+      <tr>
+        <td colspan="2">Combo Pack (Mouse + Keyboard)</td>
+        <td>₹999</td>
+        <td class="limited">Limited</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>

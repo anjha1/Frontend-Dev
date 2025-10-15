@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Location Selector</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 min-h-screen flex items-center justify-center p-4">
+
+  <div class="w-full max-w-lg bg-white p-8 rounded-xl shadow-2xl border-t-4 border-indigo-600">
+    
+    <!-- Header -->
+    <h1 class="text-3xl font-bold text-indigo-700 mb-6 text-center">🌍 Smart Location Selector</h1>
+    <p class="text-gray-500 mb-8 text-center">Select your location to see recommendations.</p>
+
+    <!-- Dropdown Form Section -->
+    <div class="space-y-6">
+      
+      <!-- Country Selector -->
+      <div>
+        <label for="country" class="block text-sm font-medium text-gray-700 mb-1">Country:</label>
+        <select id="country" name="country" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500 transition duration-150 shadow-sm">
+          <!-- Options will be populated by JS -->
+        </select>
+      </div>
+
+      <!-- State Selector -->
+      <div>
+        <label for="state" class="block text-sm font-medium text-gray-700 mb-1">State:</label>
+        <select id="state" name="state" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500 transition duration-150 shadow-sm" disabled>
+          <option value="">-- Select State --</option>
+        </select>
+      </div>
+
+      <!-- City Selector -->
+      <div>
+        <label for="city" class="block text-sm font-medium text-gray-700 mb-1">City:</label>
+        <select id="city" name="city" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500 transition duration-150 shadow-sm" disabled>
+          <option value="">-- Select City --</option>
+        </select>
+      </div>
+
+      <!-- Tourist Place Selector -->
+      <div>
+        <label for="place" class="block text-sm font-medium text-gray-700 mb-1">Favorite Tourist Place:</label>
+        <select id="place" name="place" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500 transition duration-150 shadow-sm" disabled>
+          <option value="">-- Select Place --</option>
+        </select>
+      </div>
+
+    </div>
+
+    <!-- Output Display -->
+    <div class="mt-8 p-4 bg-indigo-50 border-l-4 border-indigo-500 rounded-lg">
+        <p class="text-sm font-semibold text-indigo-700">Your Selection:</p>
+        <p id="output" class="text-md text-gray-800 font-mono mt-1">Please make your selections above.</p>
+    </div>
+
+  </div>
+
+  <script>
+    // 1. Data Structure
+    const locationData = {
+      'India': {
+        'Bihar': {
+          'Darbhanga': ['Chitragupta Mandir', 'Lalita Devi Mandir'],
+          'Patna': ['Golghar', 'Patna Sahib Gurudwara']
+        },
+        'Delhi': {
+          'New Delhi': ['India Gate', 'Lotus Temple'],
+          'Old Delhi': ['Red Fort', 'Jama Masjid']
+        }
+      },
+      'USA': {
+        'California': {
+          'Los Angeles': ['Hollywood Sign', 'Santa Monica Pier'],
+          'San Francisco': ['Golden Gate Bridge', 'Alcatraz Island']
+        },
+        'New York': {
+          'New York City': ['Statue of Liberty', 'Times Square'],
+          'Buffalo': ['Niagara Falls (US Side)', 'Buffalo Zoo']
+        }
+      }
+    };
+
+    // 2. Element References
+    const countryEl = document.getElementById('country');
+    const stateEl = document.getElementById('state');
+    const cityEl = document.getElementById('city');
+    const placeEl = document.getElementById('place');
+    const outputEl = document.getElementById('output');
+
+    // 3. Helper Function to populate dropdowns
+    function populateDropdown(selectElement, items) {
+      // Clear existing options, keeping the default placeholder
+      selectElement.innerHTML = `<option value="" disabled selected hidden>-- Select ${selectElement.id.charAt(0).toUpperCase() + selectElement.id.slice(1)} --</option>`;
+      
+      if (!items || Object.keys(items).length === 0) {
+        selectElement.disabled = true;
+        return;
+      }
+
+      // Populate new options
+      Object.keys(items).forEach(key => {
+        const option = document.createElement('option');
+        option.value = key;
+        option.textContent = key;
+        selectElement.appendChild(option);
+      });
+      selectElement.disabled = false;
+    }
+
+    // 4. Update Output
+    function updateOutput() {
+        const country = countryEl.value || 'None';
+        const state = stateEl.value || 'None';
+        const city = cityEl.value || 'None';
+        const place = placeEl.value || 'None';
+
+        outputEl.textContent = `${country} ➡️ ${state} ➡️ ${city} ➡️ ${place}`;
+    }
+
+    // 5. Event Listeners
+    
+    // Country Change
+    countryEl.addEventListener('change', () => {
+      const selectedCountry = countryEl.value;
+      const states = locationData[selectedCountry];
+      
+      // Reset lower-level dropdowns
+      populateDropdown(cityEl, {});
+      placeEl.innerHTML = `<option value="">-- Select Place --</option>`;
+      placeEl.disabled = true;
+
+      populateDropdown(stateEl, states);
+      updateOutput();
+    });
+
+    // State Change
+    stateEl.addEventListener('change', () => {
+      const selectedCountry = countryEl.value;
+      const selectedState = stateEl.value;
+      const cities = locationData[selectedCountry][selectedState];
+      
+      // Reset lower-level dropdowns
+      populateDropdown(placeEl, {});
+      placeEl.innerHTML = `<option value="">-- Select Place --</option>`;
+      placeEl.disabled = true;
+
+      populateDropdown(cityEl, cities);
+      updateOutput();
+    });
+
+    // City Change
+    cityEl.addEventListener('change', () => {
+      const selectedCountry = countryEl.value;
+      const selectedState = stateEl.value;
+      const selectedCity = cityEl.value;
+      const places = locationData[selectedCountry][selectedState][selectedCity];
+
+      // Populate places (places is an array, not an object, so we convert it)
+      const placeObject = places.reduce((acc, place) => {
+        acc[place] = place;
+        return acc;
+      }, {});
+
+      populateDropdown(placeEl, placeObject);
+      updateOutput();
+    });
+
+    // Place Change
+    placeEl.addEventListener('change', updateOutput);
+
+    // 6. Initial Population on Load
+    window.onload = () => {
+      populateDropdown(countryEl, locationData);
+      updateOutput();
+    };
+
+  </script>
+</body>
+</html>

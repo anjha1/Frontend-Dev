@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Bulletin - Modern News</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom font for a journalistic feel */
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    /* Style for the sticky nav bar */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Header Section -->
+  <header class="bg-white py-4 shadow-md">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+      <h1 class="text-4xl font-extrabold text-red-700 tracking-tight">
+        Daily Bulletin <span class="text-gray-500 font-light text-xl">| Your Reliable Source</span>
+      </h1>
+      <time datetime="2025-10-15" class="text-sm text-gray-500 hidden sm:block">
+        Wednesday, October 15, 2025
+      </time>
+    </div>
+  </header>
+
+  <!-- Navigation Bar -->
+  <nav class="sticky-nav bg-gray-900 shadow-lg">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <ul class="flex space-x-6 text-sm sm:text-base">
+        <li><a href="#" class="block py-3 px-1 text-white hover:text-red-400 font-medium transition duration-150 border-b-2 border-transparent hover:border-red-400">Home</a></li>
+        <li><a href="#" class="block py-3 px-1 text-white hover:text-red-400 font-medium transition duration-150 border-b-2 border-transparent hover:border-red-400">Sports</a></li>
+        <li><a href="#" class="block py-3 px-1 text-white hover:text-red-400 font-medium transition duration-150 border-b-2 border-transparent hover:border-red-400">Technology</a></li>
+        <li><a href="#" class="block py-3 px-1 text-white hover:text-red-400 font-medium transition duration-150 border-b-2 border-transparent hover:border-red-400">Politics</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main Content Layout (Grid) -->
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 grid grid-cols-1 lg:grid-cols-4 gap-8">
+    
+    <!-- Main News Articles (3/4 width on desktop) -->
+    <main class="lg:col-span-3 space-y-8">
+      <h2 class="text-2xl font-bold text-gray-900 border-b-2 border-red-500 pb-2">Latest Headlines</h2>
+
+      <!-- Article 1: Sports -->
+      <article class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+        <span class="inline-block bg-red-100 text-red-800 text-xs font-semibold px-3 py-1 rounded-full mb-3">SPORTS</span>
+        <h2 class="text-3xl font-bold text-gray-900 mb-2 hover:text-red-600 cursor-pointer">Local Team Wins Championship After Thrilling Final</h2>
+        <time datetime="2025-10-10" class="text-sm text-gray-500 block mb-3">October 10, 2025</time>
+        <p class="text-gray-700 leading-relaxed mb-4">A short report detailing the stunning final-minute goal that secured the championship title, ending a decade-long drought for the city's beloved football team.</p>
+        <p><a href="#" class="text-red-600 hover:text-red-800 font-medium transition duration-150 flex items-center">
+            Read Full Story 
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+        </a></p>
+      </article>
+
+      <!-- Article 2: Technology -->
+      <article class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+        <span class="inline-block bg-blue-100 text-blue-800 text-xs font-semibold px-3 py-1 rounded-full mb-3">TECHNOLOGY</span>
+        <h2 class="text-3xl font-bold text-gray-900 mb-2 hover:text-blue-600 cursor-pointer">Future is Here: New AI-Powered Product Launched</h2>
+        <time datetime="2025-09-20" class="text-sm text-gray-500 block mb-3">September 20, 2025</time>
+        <p class="text-gray-700 leading-relaxed mb-4">A short summary of the highly anticipated product launch, which promises to revolutionize home automation through advanced machine learning algorithms.</p>
+        <p><a href="#" class="text-blue-600 hover:text-blue-800 font-medium transition duration-150 flex items-center">
+            Read Full Story 
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+        </a></p>
+      </article>
+
+      <!-- Article 3: Politics -->
+      <article class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+        <span class="inline-block bg-green-100 text-green-800 text-xs font-semibold px-3 py-1 rounded-full mb-3">POLITICS</span>
+        <h2 class="text-3xl font-bold text-gray-900 mb-2 hover:text-green-600 cursor-pointer">Major Policy Update Passed By Legislative Assembly</h2>
+        <time datetime="2025-08-01" class="text-sm text-gray-500 block mb-3">August 1, 2025</time>
+        <p class="text-gray-700 leading-relaxed mb-4">A short summary detailing the key features of the new policy change focused on environmental protection and sustainable development for the region.</p>
+        <p><a href="#" class="text-green-600 hover:text-green-800 font-medium transition duration-150 flex items-center">
+            Read Full Story 
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+        </a></p>
+      </article>
+
+    </main>
+
+    <!-- Sidebar (1/4 width on desktop) -->
+    <aside class="lg:col-span-1 hidden lg:block">
+      <div class="bg-white p-6 rounded-xl shadow-lg border-t-4 border-red-500 sticky top-20">
+        <h3 class="text-xl font-bold text-gray-800 mb-4 border-b pb-2">🔥 Popular Topics</h3>
+        <ul class="space-y-3">
+          <li class="border-b border-gray-100 pb-2"><a href="#" class="text-gray-700 hover:text-red-500 transition duration-150">#ElectionNews</a></li>
+          <li class="border-b border-gray-100 pb-2"><a href="#" class="text-gray-700 hover:text-red-500 transition duration-150">#FootballHighlights</a></li>
+          <li class="border-b border-gray-100 pb-2"><a href="#" class="text-gray-700 hover:text-red-500 transition duration-150">#StartupFunding</a></li>
+          <li class="border-b border-gray-100 pb-2"><a href="#" class="text-gray-700 hover:text-red-500 transition duration-150">#LocalWeatherAlerts</a></li>
+          <li class="pb-0"><a href="#" class="text-gray-700 hover:text-red-500 transition duration-150">#GlobalMarkets</a></li>
+        </ul>
+      </div>
+    </aside>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-6 mt-10">
+    <div class="max-w-6xl mx-auto px-4 text-center text-sm">
+      <p>Contact: <a href="mailto:contact@dailybulletin.example" class="text-red-400 hover:underline">contact@dailybulletin.example</a> | &copy; 2025 Daily Bulletin. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

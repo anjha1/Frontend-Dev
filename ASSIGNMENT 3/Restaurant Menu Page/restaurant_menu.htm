@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Spice House - Authentic Indian Menu</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom font */
+    body {
+      font-family: 'Inter', sans-serif;
+      scroll-behavior: smooth;
+    }
+    /* Simple utility for the active navigation state */
+    .active-link {
+        border:-b-4 border-yellow-400 text-yellow-400 font-bold;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Header and Sticky Navigation -->
+  <header class="bg-red-700 shadow-xl sticky top-0 z-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col md:flex-row justify-between items-center">
+      <h1 class="text-4xl font-extrabold text-white tracking-wider mb-2 md:mb-0">
+        The Spice House 🌶️
+      </h1>
+      
+      <!-- Navigation Links -->
+      <nav id="menu-nav">
+        <ul class="flex space-x-6 text-lg text-white font-medium">
+          <li><a href="#starters" class="hover:text-yellow-300 transition duration-150 p-2 block" onclick="setActiveLink(this)">Starters</a></li>
+          <li><a href="#main" class="hover:text-yellow-300 transition duration-150 p-2 block active-link" onclick="setActiveLink(this)">Main Course</a></li>
+          <li><a href="#desserts" class="hover:text-yellow-300 transition duration-150 p-2 block" onclick="setActiveLink(this)">Desserts</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Area: Menu Sections -->
+  <main class="max-w-4xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+    
+    <!-- Dish Card Component -->
+    <!-- Reusable function to create dish cards -->
+    <script>
+        function createDishCard(name, description, price) {
+            return `
+                <div class="bg-white p-5 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border-l-4 border-red-500 flex justify-between items-center">
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">${name}</h3>
+                        <p class="text-sm text-gray-500">${description}</p>
+                    </div>
+                    <span class="text-2xl font-extrabold text-red-600 px-4 py-2 bg-red-100 rounded-full">
+                        ${price}
+                    </span>
+                </div>
+            `;
+        }
+    </script>
+
+    <!-- Starters Section -->
+    <section id="starters" class="mb-12 pt-16 -mt-16">
+      <h2 class="text-4xl font-extrabold text-red-700 mb-6 border-b-2 border-red-300 pb-2">
+        Starters 🔥
+      </h2>
+      <div class="space-y-4" id="starters-list">
+        <!-- Dish 1 -->
+        <script>document.getElementById('starters-list').innerHTML += createDishCard('Samosa (2 pcs)', 'Crispy pastry filled with spiced potatoes and peas. Served with chutney.', '₹40');</script>
+        <!-- Additional Starter -->
+        <script>document.getElementById('starters-list').innerHTML += createDishCard('Onion Bhaji', 'Finely sliced onions, battered and deep-fried to a golden crisp.', '₹90');</script>
+      </div>
+    </section>
+
+    <!-- Main Course Section -->
+    <section id="main" class="mb-12 pt-16 -mt-16">
+      <h2 class="text-4xl font-extrabold text-red-700 mb-6 border-b-2 border-red-300 pb-2">
+        Main Course 🍛
+      </h2>
+      <div class="space-y-4" id="main-list">
+        <!-- Dish 1 -->
+        <script>document.getElementById('main-list').innerHTML += createDishCard('Paneer Butter Masala', 'Soft cottage cheese cubes simmered in a rich, creamy tomato and cashew nut gravy.', '₹180');</script>
+        <!-- Additional Main -->
+        <script>document.getElementById('main-list').innerHTML += createDishCard('Chicken Tikka Masala', 'Grilled chicken pieces cooked in a spiced curry sauce.', '₹250');</script>
+        <!-- Note: The Combo Pack from the previous request wasn't here, so I'll add a modern equivalent -->
+        <script>document.getElementById('main-list').innerHTML += createDishCard('Thali Special', 'Chef\'s choice of two vegetables, dal, rice, raita, and naan bread.', '₹350');</script>
+      </div>
+    </section>
+
+    <!-- Desserts Section -->
+    <section id="desserts" class="mb-12 pt-16 -mt-16">
+      <h2 class="text-4xl font-extrabold text-red-700 mb-6 border-b-2 border-red-300 pb-2">
+        Desserts 🍦
+      </h2>
+      <div class="space-y-4" id="desserts-list">
+        <!-- Dish 1 -->
+        <script>document.getElementById('desserts-list').innerHTML += createDishCard('Gulab Jamun (2 pcs)', 'Deep-fried milk solids soaked in rose-flavored sugar syrup.', '₹60');</script>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white mt-12 py-8">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p class="text-lg font-semibold mb-2">The Spice House</p>
+      <p class="text-sm text-gray-400">
+        <span class="mr-4">📞 Contact: +91-9876543210</span> | <span>📍 Address: Darbhanga, Bihar</span>
+      </p>
+      <p class="text-xs mt-4 text-gray-500">&copy; 2025 All Rights Reserved.</p>
+    </div>
+  </footer>
+  
+  <script>
+    // Set initial active link
+    document.addEventListener('DOMContentLoaded', () => {
+        // Find the "Main Course" link and set it as active on load, as it's typically the first visible section
+        const mainLink = document.querySelector('a[href="#main"]');
+        if (mainLink) {
+            mainLink.classList.add('active-link');
+        }
+    });
+
+    /**
+     * Highlights the currently active navigation link.
+     * @param {HTMLElement} clickedLink - The link element that was clicked.
+     */
+    function setActiveLink(clickedLink) {
+        // Remove active class from all links
+        document.querySelectorAll('#menu-nav a').forEach(link => {
+            link.classList.remove('active-link');
+        });
+        // Add active class to the clicked link
+        clickedLink.classList.add('active-link');
+    }
+
+    // Scroll listener to update the active link when scrolling
+    window.addEventListener('scroll', () => {
+        let current = '';
+        const sections = document.querySelectorAll('main section');
+        const navHeight = document.querySelector('header').offsetHeight;
+
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop - navHeight - 1; // Subtract nav height and a bit more
+            const sectionHeight = section.clientHeight;
+            if (pageYOffset >= sectionTop && pageYOffset < sectionTop + sectionHeight) {
+                current = section.getAttribute('id');
+            }
+        });
+
+        document.querySelectorAll('#menu-nav a').forEach(link => {
+            link.classList.remove('active-link');
+            if (link.getAttribute('href').includes(current)) {
+                link.classList.add('active-link');
+            }
+        });
+    });
+  </script>
+
+</body>
+</html>

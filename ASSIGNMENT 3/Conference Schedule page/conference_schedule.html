@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Global Tech Conference Schedule</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom font for a modern feel */
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 min-h-screen p-4 sm:p-8">
+
+  <div class="max-w-5xl mx-auto bg-white p-6 sm:p-10 rounded-xl shadow-2xl">
+    
+    <!-- Header -->
+    <h1 class="text-5xl font-extrabold text-gray-900 mb-2">
+      Conference Schedule 🗓️
+    </h1>
+    <p class="text-xl text-blue-600 font-medium mb-10">
+      Innovate 2025: The Future of Digital Transformation
+    </p>
+
+    <!-- Schedule Section -->
+    <section class="space-y-12">
+      <h2 class="text-3xl font-bold text-gray-800 border-b-2 border-yellow-500 pb-2">
+        Day 1: AI & Data Focus
+      </h2>
+      
+      <!-- Timeline/Schedule Grid -->
+      <div class="grid grid-cols-1 gap-6">
+
+        <!-- Session Card: Keynote -->
+        <div class="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+          <div class="flex flex-col md:flex-row justify-between items-start md:items-center">
+            
+            <!-- Time Block -->
+            <div class="mb-4 md:mb-0 w-full md:w-1/4">
+              <span class="block text-sm font-semibold text-gray-500">Session 1 | Morning</span>
+              <span class="text-2xl font-extrabold text-blue-800">09:00 - 11:00</span>
+            </div>
+            
+            <!-- Details Block -->
+            <div class="w-full md:w-3/4 md:pl-6 border-t md:border-t-0 md:border-l border-gray-200 pt-4 md:pt-0">
+              <h3 class="text-2xl font-bold text-gray-900 mb-1">Keynote: Future of AI</h3>
+              <p class="text-lg text-gray-600 mb-2">Exploring the next decade of artificial intelligence and its impact on industry.</p>
+              <div class="flex items-center space-x-2">
+                <!-- Speaker Icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-500" viewBox="0 0 20 20" fill="currentColor">
+                  <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd" />
+                </svg>
+                <span class="font-semibold text-red-600">Dr. Rao</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Session Card: Data Pipelines -->
+        <div class="bg-green-50 border-l-4 border-green-600 p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+          <div class="flex flex-col md:flex-row justify-between items-start md:items-center">
+            
+            <!-- Time Block -->
+            <div class="mb-4 md:mb-0 w-full md:w-1/4">
+              <span class="block text-sm font-semibold text-gray-500">Session 2 | Afternoon</span>
+              <span class="text-2xl font-extrabold text-green-800">13:00 - 15:00</span>
+            </div>
+            
+            <!-- Details Block -->
+            <div class="w-full md:w-3/4 md:pl-6 border-t md:border-t-0 md:border-l border-gray-200 pt-4 md:pt-0">
+              <h3 class="text-2xl font-bold text-gray-900 mb-1">Building Scalable Data Pipelines</h3>
+              <p class="text-lg text-gray-600 mb-2">A technical deep dive into modern ETL and stream processing techniques.</p>
+              <div class="flex items-center space-x-2">
+                <!-- Speaker Icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-500" viewBox="0 0 20 20" fill="currentColor">
+                  <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd" />
+                </svg>
+                <span class="font-semibold text-red-600">Ms. Verma</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Session Card: Panel Discussion -->
+        <div class="bg-yellow-50 border-l-4 border-yellow-600 p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+          <div class="flex flex-col md:flex-row justify-between items-start md:items-center">
+            
+            <!-- Time Block -->
+            <div class="mb-4 md:mb-0 w-full md:w-1/4">
+              <span class="block text-sm font-semibold text-gray-500">Session 3 | Evening</span>
+              <span class="text-2xl font-extrabold text-yellow-800">16:00 - 18:00</span>
+            </div>
+            
+            <!-- Details Block -->
+            <div class="w-full md:w-3/4 md:pl-6 border-t md:border-t-0 md:border-l border-gray-200 pt-4 md:pt-0">
+              <h3 class="text-2xl font-bold text-gray-900 mb-1">Future Trends in Technology</h3>
+              <p class="text-lg text-gray-600 mb-2">An open discussion on emerging tech, ethics, and career paths.</p>
+              <div class="flex items-center space-x-2">
+                <!-- Speaker Icon -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-500" viewBox="0 0 20 20" fill="currentColor">
+                  <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18H2v-1h4v-1a6 6 0 0112 0v1h4v1z" />
+                </svg>
+                <span class="font-semibold text-red-600">Multiple Speakers</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Note -->
+    <div class="mt-10 p-4 bg-gray-100 rounded-lg text-center text-sm text-gray-600 italic">
+      <p>Schedule subject to change. Please check the official conference app for real-time updates.</p>
+    </div>
+  </div>
+
+</body>
+</html>

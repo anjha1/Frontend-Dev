@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Registration Form</title>
+  <style>
+    /* Basic CSS for a clean look */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 20px;
+      padding: 0;
+      background-color: #f7f7f7;
+    }
+    h1, h2 {
+      color: #333;
+      border-bottom: 2px solid #007bff;
+      padding-bottom: 5px;
+      margin-top: 30px;
+    }
+    form {
+      max-width: 600px;
+      margin-bottom: 30px;
+      padding: 20px;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+    fieldset {
+      border: 1px solid #ccc;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 6px;
+    }
+    legend {
+      font-weight: bold;
+      color: #007bff;
+      padding: 0 10px;
+    }
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 600;
+      margin-top: 10px;
+    }
+    input[type="text"],
+    input[type="email"],
+    select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 10px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      box-sizing: border-box; /* Crucial for padding/border within width */
+    }
+    /* Table Styling */
+    table {
+      width: 100%;
+      max-width: 600px;
+      border-collapse: collapse;
+      margin-top: 15px;
+      background-color: #fff;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+    thead th {
+      background-color: #007bff;
+      color: white;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+    button {
+      background-color: #28a745;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 1em;
+      margin-top: 10px;
+    }
+    button:hover {
+      background-color: #218838;
+    }
+  </style>
+</head>
+<body>
+  <h1>Course Registration 📝</h1>
+  <form action="/submit-registration" method="POST">
+    
+    <fieldset>
+      <legend>Student Details</legend>
+      
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" 
+             placeholder="e.g., Jane Doe" 
+             title="Enter your full name"
+             required> <label for="email">Email:</label>
+      <input type="email" id="email" name="email" 
+             placeholder="jane.doe@example.com"
+             title="Enter a valid email address"
+             required> </fieldset>
+
+    <fieldset>
+      <legend>Course Selection</legend>
+      
+      <label for="course">Select Course:</label>
+      <select id="course" name="course" required>
+        <option value="" disabled selected hidden>Choose a course...</option> 
+        <option value="data">Data Analytics</option>
+        <option value="web">Front-End Development</option>
+        <option value="ai">Artificial Intelligence</option>
+      </select>
+    </fieldset>
+    
+    <button type="submit">Register Now</button>
+
+  </form>
+
+  ---
+  
+  <h2>Available Schedules 📅</h2>
+  <table aria-label="Available class schedules"> <thead>
+      <tr>
+        <th>Day</th>
+        <th>Time (IST)</th> <th>Instructor</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Monday</td>
+        <td>10:00 - 12:00</td>
+        <td>Dr. Sharma</td>
+      </tr>
+      <tr>
+        <td>Wednesday</td>
+        <td>14:00 - 16:00</td>
+        <td>Ms. Patel</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>

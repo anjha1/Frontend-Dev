@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top 3 Travel Destinations - Guide</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom style for the subtle wave effect at the top */
+    .hero-header {
+        background: linear-gradient(180deg, #1e40af 0%, #1d4ed8 70%, #f9fafb 100%);
+    }
+    body {
+        font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Header Section with Hero Styling -->
+  <header class="hero-header text-white pt-10 pb-20 shadow-xl">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h1 class="text-5xl font-extrabold tracking-tight">
+        ✨ Top 3 Indian Travel Destinations ✨
+      </h1>
+      <p class="mt-3 text-xl font-light opacity-90">
+        Discover your next unforgettable adventure.
+      </p>
+    </div>
+  </header>
+
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 -mt-10 mb-10">
+
+    <!-- Main Content: Destinations Grid -->
+    <main class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+      
+      <!-- Goa Destination Card -->
+      <article class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 overflow-hidden">
+        <img 
+          src="https://placehold.co/600x400/10b981/ffffff?text=Goa+Beaches" 
+          alt="Goa Beach" 
+          class="w-full h-48 object-cover"
+          onerror="this.onerror=null; this.src='https://placehold.co/600x400/fcd34d/1f2937?text=Goa'"
+        >
+        <div class="p-6">
+          <h2 class="text-3xl font-bold text-gray-900 mb-2">Goa 🏖️</h2>
+          <p class="text-gray-600 mb-4 text-sm">Beaches, vibrant nightlife, and world-class seafood.</p>
+          <blockquote class="border-l-4 border-yellow-500 pl-4 py-1 text-gray-700 italic text-base bg-yellow-50 rounded-r">
+            "A perfect beach getaway."
+          </blockquote>
+          <a href="#" class="mt-4 inline-block text-blue-600 hover:text-blue-800 font-medium">Explore Goa →</a>
+        </div>
+      </article>
+
+      <!-- Manali Destination Card -->
+      <article class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 overflow-hidden">
+        <img 
+          src="https://placehold.co/600x400/3b82f6/ffffff?text=Manali+Mountains" 
+          alt="Manali" 
+          class="w-full h-48 object-cover"
+          onerror="this.onerror=null; this.src='https://placehold.co/600x400/93c5fd/1f2937?text=Manali'"
+        >
+        <div class="p-6">
+          <h2 class="text-3xl font-bold text-gray-900 mb-2">Manali ⛰️</h2>
+          <p class="text-gray-600 mb-4 text-sm">Towering mountains, thrilling trekking routes, and refreshing cool weather.</p>
+          <blockquote class="border-l-4 border-yellow-500 pl-4 py-1 text-gray-700 italic text-base bg-yellow-50 rounded-r">
+            "A nature lover's paradise."
+          </blockquote>
+          <a href="#" class="mt-4 inline-block text-blue-600 hover:text-blue-800 font-medium">Plan Manali Trip →</a>
+        </div>
+      </article>
+
+      <!-- Varanasi Destination Card -->
+      <article class="bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1 overflow-hidden">
+        <img 
+          src="https://placehold.co/600x400/8b5cf6/ffffff?text=Varanasi+Ghats" 
+          alt="Varanasi" 
+          class="w-full h-48 object-cover"
+          onerror="this.onerror=null; this.src='https://placehold.co/600x400/a78bfa/1f2937?text=Varanasi'"
+        >
+        <div class="p-6">
+          <h2 class="text-3xl font-bold text-gray-900 mb-2">Varanasi 🙏</h2>
+          <p class="text-gray-600 mb-4 text-sm">Ancient spiritual ghats, mesmerizing ceremonies, and incredibly rich culture.</p>
+          <blockquote class="border-l-4 border-yellow-500 pl-4 py-1 text-gray-700 italic text-base bg-yellow-50 rounded-r">
+            "A soulful cultural experience."
+          </blockquote>
+          <a href="#" class="mt-4 inline-block text-blue-600 hover:text-blue-800 font-medium">See Varanasi Guide →</a>
+        </div>
+      </article>
+
+    </main>
+    
+    <!-- Sidebar: Travel Tips -->
+    <aside class="mt-12 bg-white p-8 rounded-xl shadow-lg border-t-4 border-blue-400">
+      <h3 class="text-2xl font-bold text-gray-800 mb-4 flex items-center space-x-2">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+        Essential Travel Tips
+      </h3>
+      <ul class="space-y-3 text-lg list-disc pl-5">
+        <li class="text-gray-700">Always carry a **photocopy of your ID** and keep originals secure.</li>
+        <li class="text-gray-700">**Book accommodation in advance**, especially during peak seasons.</li>
+        <li class="text-gray-700">**Respect local customs** and dress codes, particularly at religious sites.</li>
+        <li class="text-gray-700">Download offline maps before starting your journey.</li>
+      </ul>
+    </aside>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-6 mt-12">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <p class="text-sm">© 2025 Travel Guide | All rights reserved.</p>
+      <p class="text-xs mt-1 text-gray-400">Disclaimer: Images are placeholders for demonstration purposes.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

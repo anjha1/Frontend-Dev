@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechSolutions Pvt. Ltd. | Modern Layout</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom font for a clean, modern look */
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 min-h-screen text-gray-800">
+
+  <!-- Header and Navigation -->
+  <header class="bg-blue-600 shadow-lg sticky top-0 z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center py-4">
+      
+      <!-- Logo/Title -->
+      <h1 class="text-3xl font-extrabold text-white tracking-tight mb-2 md:mb-0">
+        <span class="bg-white text-blue-600 px-2 rounded-lg mr-1">T</span>TechSolutions
+      </h1>
+      
+      <!-- Navigation -->
+      <nav>
+        <ul class="flex space-x-6 text-white font-medium">
+          <li class="hover:text-blue-200 transition duration-150 cursor-pointer">Home</li>
+          <li class="hover:text-blue-200 transition duration-150 cursor-pointer">About</li>
+          <li class="hover:text-blue-200 transition duration-150 cursor-pointer">Services</li>
+          <li class="hover:text-blue-200 transition duration-150 cursor-pointer">Contact</li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+    
+    <!-- Responsive Grid Layout: 3 columns on desktop, 1 column on mobile -->
+    <main class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+      <!-- Content Column (Spans 2/3 on desktop) -->
+      <div class="md:col-span-2 space-y-8">
+        
+        <!-- About Section -->
+        <section class="bg-white p-8 rounded-xl shadow-lg border border-gray-100">
+          <h2 class="text-3xl font-semibold text-blue-700 mb-4">About the Company</h2>
+          <p class="text-lg leading-relaxed text-gray-600">
+            TechSolutions is committed to innovation, building reliable, scalable software products and digital solutions tailored specifically for small and medium businesses (SMBs). We believe technology should be an asset, not a burden. Our agile process ensures rapid delivery and continuous improvement.
+          </p>
+        </section>
+        
+        <!-- Services Section -->
+        <section class="bg-white p-8 rounded-xl shadow-lg border border-gray-100">
+          <h2 class="text-3xl font-semibold text-blue-700 mb-4">Services Offered</h2>
+          <ul class="space-y-3 list-disc list-inside text-lg text-gray-700">
+            <li class="pl-2">
+              <span class="font-medium text-gray-900">Web Development:</span> Cutting-edge, secure, and performant web applications and bespoke sites.
+            </li>
+            <li class="pl-2">
+              <span class="font-medium text-gray-900">Data Analytics:</span> Transforming raw data into actionable insights for strategic decision-making.
+            </li>
+            <li class="pl-2">
+              <span class="font-medium text-gray-900">Cloud Consulting:</span> Expertise in migration, optimization, and management of cloud infrastructure (AWS, Azure, GCP).
+            </li>
+          </ul>
+        </section>
+        
+      </div>
+      
+      <!-- Aside/Sidebar Column (1/3 on desktop) -->
+      <aside class="md:col-span-1">
+        <div class="bg-blue-50 p-6 rounded-xl shadow-md border-l-4 border-blue-500">
+          <h3 class="text-xl font-bold text-blue-700 mb-4">Our Vision</h3>
+          <blockquote class="text-gray-600 italic border-l-2 border-gray-400 pl-4 py-1">
+            "Our mission is to simplify technology for every business, enabling growth and efficiency through smart, user-friendly solutions." 
+            <footer class="mt-2 text-sm font-semibold text-blue-800">— CEO, TechSolutions</footer>
+          </blockquote>
+        </div>
+        
+        <!-- Call to Action Card -->
+        <div class="bg-yellow-400 p-6 mt-6 rounded-xl shadow-md text-center">
+            <h3 class="text-xl font-bold text-gray-800 mb-3">Ready to Start?</h3>
+            <button class="w-full bg-gray-800 text-white py-3 rounded-lg hover:bg-gray-700 transition duration-300 font-semibold shadow-md">
+                Get a Free Consultation
+            </button>
+        </div>
+      </aside>
+      
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white mt-12 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p class="text-lg mb-2">
+        &copy; 2025 TechSolutions Pvt. Ltd. All rights reserved.
+      </p>
+      <div class="text-sm text-gray-400 space-y-1">
+        <p>
+          <span class="font-semibold text-gray-200">Contact:</span> hr@techsolutions.example
+        </p>
+        <p>
+          <span class="font-semibold text-gray-200">Address:</span> Chatariya, Darbhanga, Bihar
+        </p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

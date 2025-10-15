@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="canonical" href="https://www.achhuta.info/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Achhuta Nand Jha</title>
+    <link rel="icon" type="image/png" href="a1.jpg">
+    <meta name="description" content="Achhuta Nand Jha Portfolio - Data Analytics, Data Science, Python Programming, AI Projects, Google Certifications, and B.Tech in CSE. View experience, projects, resume, and more.">
+    <meta name="google-site-verification" content="DibW9-BVr6Kt5JDjaUgJuH73CowFd73ng0v1mxlHees" />
+
+    <style>
+        :root {
+            --primary-color: #000;
+            --secondary-color: #007bff;
+            --background-light: #fff;
+            --background-page: #f0f8ff; /* A slightly softer background */
+            --text-color: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-page);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding-bottom: 60px; /* Space for the fixed footer */
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: var(--background-light);
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3rem; /* Reduced for better initial visual */
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 10px;
+        }
+
+        nav ul li a {
+            color: var(--background-light);
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px 10px;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ccc;
+            text-decoration: underline;
+        }
+
+        .about-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+            background-color: var(--background-light);
+            max-width: 800px;
+            margin: 40px auto;
+            border-radius: 10px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15); /* Slightly stronger shadow */
+        }
+
+        .about-section img {
+            border-radius: 50%;
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border: 5px solid var(--secondary-color); /* Used secondary color for border */
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .about-section h2 {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin: 20px 0 10px;
+        }
+
+        .about-section p {
+            font-size: 1rem;
+            text-align: justify;
+            max-width: 100%;
+            margin-bottom: 15px;
+        }
+
+        .button-group {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .contact-button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: var(--secondary-color);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        .contact-button:hover {
+            background-color: #0056b3; /* Darker blue */
+            transform: translateY(-2px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: var(--primary-color);
+            color: var(--background-light);
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+            box-sizing: border-box;
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 0.9rem;
+        }
+
+        .hitwebcounter img {
+            vertical-align: middle;
+            margin-left: 20px;
+        }
+
+        /* --- Mobile Styles --- */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.2rem;
+            }
+
+            /* Hamburger icon visibility */
+            .hamburger {
+                display: block;
+                position: absolute;
+                top: 25px;
+                right: 20px;
+                cursor: pointer;
+                color: white;
+                font-size: 1.5rem;
+                z-index: 10;
+            }
+
+            /* Navigation menu state */
+            nav ul {
+                flex-direction: column;
+                gap: 5px;
+                position: absolute;
+                top: 65px;
+                left: 0;
+                width: 100%;
+                background-color: #222; /* Darker overlay for menu */
+                padding: 10px 0;
+                display: none;
+                z-index: 5;
+            }
+
+            nav ul.active {
+                display: flex;
+            }
+
+            nav ul li {
+                text-align: center;
+                padding: 5px 0;
+            }
+
+            .about-section {
+                margin: 20px 10px;
+                padding: 20px 15px;
+                width: auto;
+            }
+            
+            .button-group {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .contact-button {
+                width: 90%;
+            }
+
+            footer {
+                position: relative; /* Un-fix the footer on mobile */
+                margin-top: 20px;
+                padding: 10px;
+                width: 100%;
+            }
+
+            body {
+                padding-bottom: 0;
+            }
+            
+            .hitwebcounter img {
+                margin-top: 10px;
+                margin-left: 0;
+                display: block;
+            }
+        }
+
+        /* Desktop styles - Hide hamburger */
+        @media (min-width: 769px) {
+            .hamburger {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+        <h1>Achhuta Nand Jha</h1>
+        <nav>
+            <ul>
+                <li><a href="projects/">Projects</a></li>
+                <li><a href="experience/">Experience</a></li>
+                <li><a href="contact/">Contact</a></li>
+                <li><a href="certification/">Certification</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="about-section">
+            <img src="https://raw.githubusercontent.com/anjha1/portfolio-/master/a.jpeg" alt="Achhuta Nand Jha's profile picture">
+            <h2>About Me</h2>
+
+            <p>
+                Hello! I'm **Achhuta Nand Jha**, a diligent and enthusiastic B.Tech student majoring in **Data Analytics** at GLA University, hailing from Bihar, India. With a deep passion for coding and deriving actionable insights from data, I've complemented my academic journey with certifications from reputable platforms like Google Skill Shop and GUVI Geek Networks.
+            </p>
+
+            <p>
+                My academic foundation includes securing 72.4% in Intermediate from Marwari College and 67.4% in high school from C.K.N High School. I am deeply focused on **Data Science**, **Data Analytics**, AI Projects, and continuously honing my skills in Python programming and related technologies.
+            </p>
+
+            <p>
+                When I'm not immersed in data or code, you can find me on the cricket field or engrossed in the pages of a captivating book. My ultimate goal is to secure a position in a respected company where I can contribute meaningfully to data-driven decision-making and further my professional growth.
+            </p>
+
+            <div class="button-group">
+                <a href="https://sites.google.com/view/achhuta-nand-jha/my-activity" class="contact-button" target="_blank">My Activity</a>
+                <a href="http://wa.me/918439131459" class="contact-button" target="_blank">WhatsApp Me</a>
+                <a href="https://anjha1.github.io/Anjha-3D-Resume/" target="_blank" class="contact-button">My Resume (3D)</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2025 Achhuta Nand Jha. All rights reserved.
+            <a href="https://www.hitwebcounter.com" target="_blank" class="hitwebcounter">
+                <img src="https://hitwebcounter.com/counter/counter.php?page=19934730&style=0005&nbdigits=9&type=ip&initCount=1000"
+                      title="Counter Widget"
+                      alt="Visit counter For Websites"
+                      border="0" />
+            </a>
+        </p>
+    </footer>
+
+    <script>
+        // Toggles the 'active' class on the navigation list for mobile menu display
+        function toggleMenu() {
+            const navUl = document.querySelector('nav ul');
+            navUl.classList.toggle('active');
+        }
+
+        // Close menu when clicking outside on mobile (Improved logic)
+        document.addEventListener('click', function(event) {
+            const navUl = document.querySelector('nav ul');
+            const hamburger = document.querySelector('.hamburger');
+
+            // Check if the menu is open AND the click is NOT inside the nav AND NOT on the hamburger
+            if (navUl.classList.contains('active') && !navUl.contains(event.target) && !hamburger.contains(event.target)) {
+                navUl.classList.remove('active');
+            }
+        });
+        
+        // Canonical redirect logic
+        if (window.location.hostname === 'achhuta.info') {
+            window.location.href = 'https://www.achhuta.info';
+        }
+    </script>
+
+</body>
+</html>

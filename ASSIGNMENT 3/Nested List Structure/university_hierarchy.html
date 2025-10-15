@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University Hierarchy Tree</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom style for the collapse transition */
+    .collapse-content {
+      transition: max-height 0.3s ease-in-out, padding 0.3s ease-in-out, opacity 0.3s;
+      overflow: hidden;
+      max-height: 0;
+      opacity: 0;
+    }
+    .collapse-content.expanded {
+      max-height: 500px; /* A large enough value to accommodate content */
+      padding-top: 1rem;
+      padding-bottom: 0.5rem;
+      opacity: 1;
+    }
+    .hover-scale:hover {
+        transform: scale(1.01);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+</head>
+<body class="bg-gray-100 min-h-screen p-6 sm:p-10">
+
+  <div class="max-w-4xl mx-auto bg-white p-6 sm:p-8 rounded-xl shadow-2xl">
+    <h1 class="text-4xl font-extrabold text-gray-900 mb-8 border-b-4 border-blue-600 pb-2">
+      University Structure 🏛️
+    </h1>
+
+    <!-- Level 1: University -->
+    <div class="bg-blue-600 text-white p-5 rounded-lg shadow-xl mb-6">
+      <div class="text-2xl font-bold">GLA University</div>
+
+      <!-- Container for Departments (Level 2) -->
+      <div class="pl-4 pt-4 space-y-4">
+
+        <!-- Department: Computer Science -->
+        <div class="bg-blue-100 text-gray-800 p-4 rounded-lg shadow-md cursor-pointer hover-scale transition duration-300" 
+             onclick="toggleCollapse(this.nextElementSibling)">
+          <div class="flex items-center justify-between">
+            <span class="text-xl font-semibold">Department of Computer Science</span>
+            <span class="text-xl font-extrabold text-blue-800">+</span>
+          </div>
+        </div>
+        <div class="collapse-content border-l-4 border-blue-300 pl-6 text-left">
+          
+          <!-- Level 3: Courses List -->
+          <div class="text-lg font-bold mb-3 text-blue-700">Courses</div>
+          <ul class="space-y-4">
+            
+            <!-- Course 1: Data Structures -->
+            <li class="p-3 bg-white rounded-lg shadow-sm">
+              <div class="font-medium text-gray-900 mb-1">Data Structures</div>
+              <ol class="list-decimal list-inside text-sm text-gray-600 pl-4 space-y-0.5">
+                <li><span class="font-semibold">Topics:</span> Arrays, Linked Lists, Trees</li>
+              </ol>
+            </li>
+            
+            <!-- Course 2: Database Systems -->
+            <li class="p-3 bg-white rounded-lg shadow-sm">
+              <div class="font-medium text-gray-900 mb-1">Database Systems</div>
+              <ol class="list-decimal list-inside text-sm text-gray-600 pl-4 space-y-0.5">
+                <li><span class="font-semibold">Topics:</span> SQL, Normalization</li>
+              </ol>
+            </li>
+          </ul>
+        </div>
+        
+        <!-- Department: Mathematics -->
+        <div class="bg-blue-100 text-gray-800 p-4 rounded-lg shadow-md cursor-pointer hover-scale transition duration-300"
+             onclick="toggleCollapse(this.nextElementSibling)">
+          <div class="flex items-center justify-between">
+            <span class="text-xl font-semibold">Department of Mathematics</span>
+            <span class="text-xl font-extrabold text-blue-800">+</span>
+          </div>
+        </div>
+        <div class="collapse-content border-l-4 border-blue-300 pl-6 text-left">
+
+          <!-- Level 3: Courses List -->
+          <div class="text-lg font-bold mb-3 text-blue-700">Courses</div>
+          <ul class="space-y-4">
+
+            <!-- Course 1: Calculus -->
+            <li class="p-3 bg-white rounded-lg shadow-sm">
+              <div class="font-medium text-gray-900 mb-1">Calculus</div>
+              <ol class="list-decimal list-inside text-sm text-gray-600 pl-4 space-y-0.5">
+                <li><span class="font-semibold">Topics:</span> Limits, Integrals</li>
+              </ol>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * Toggles the visibility and styling of the collapsible content block.
+     * @param {HTMLElement} content - The content div to expand or collapse.
+     */
+    function toggleCollapse(content) {
+      const isExpanded = content.classList.contains('expanded');
+      const icon = content.previousElementSibling.querySelector('span:last-child');
+      
+      if (isExpanded) {
+        content.classList.remove('expanded');
+        icon.textContent = '+';
+      } else {
+        // Collapse all others before expanding this one (optional, but cleaner)
+        document.querySelectorAll('.collapse-content.expanded').forEach(item => {
+          item.classList.remove('expanded');
+          item.previousElementSibling.querySelector('span:last-child').textContent = '+';
+        });
+
+        content.classList.add('expanded');
+        icon.textContent = '–'; // Use an en dash for a cleaner look
+      }
+    }
+  </script>
+</body>
+</html>
